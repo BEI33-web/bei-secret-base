@@ -1,0 +1,32 @@
+media:
+  - name: images
+    input: images
+    output: /images
+    extensions: [png, jpg, jpeg, webp, gif]
+
+content:
+  - name: blog
+    label: Blog 文章
+    type: file
+    file: posts.json
+    fields:
+      - name: posts
+        label: 文章列表
+        type: list
+        fields:
+          - name: title
+            label: 标题
+            type: string
+          - name: date
+            label: 日期
+            type: datetime
+          - name: tags
+            label: 标签
+            type: string
+          - name: text
+            label: 正文
+            type: rich-text
+          - name: image
+            label: 配图（可选）
+            type: image
+            required: false
