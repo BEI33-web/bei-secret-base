@@ -20,7 +20,7 @@ content:
             type: string
           - name: date
             label: 日期
-            type: date
+            type: string
           - name: tags
             label: 标签
             type: string
@@ -31,5 +31,3 @@ content:
             label: 配图（可选）
             type: image
             required: false
-
-
